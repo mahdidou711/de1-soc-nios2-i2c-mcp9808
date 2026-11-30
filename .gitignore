@@ -1,0 +1,52 @@
+# Quartus databases and caches
+db/
+incremental_db/
+greybox_tmp/
+.qsys_edit/
+*.qws
+*.bak
+
+# Generated Platform Designer files
+/quartus/nios_system/
+*.sopcinfo
+
+# Quartus reports and build products
+*.rpt
+*.rpt.htm
+*.rpt.htm_files/
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sld
+*.cdf
+c5_pin_model_dump.txt
+
+# FPGA, Nios II and host build products
+*.sof
+*.pof
+*.rbf
+*.elf
+*.srec
+*.o
+*.objdump
+*.cf
+/build/
+/results/
+
+# Internal material, reference files and archives
+documentation_interne/
+AGENTS.md
+/ref/
+*.zip
+*.pdf
+
+# Local environments and caches
+.vscode/
+.idea/
+__pycache__/
+.pytest_cache/
+.mplconfig/
+.venv/
+.env
