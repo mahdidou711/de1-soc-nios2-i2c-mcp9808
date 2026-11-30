@@ -38,8 +38,7 @@ four-digit BCD conversion and NACK handling with a scripted I2C bus. They
 run on the host only and do not cover the VHDL or the Nios II build.
 
 `make all` builds the host test executable. `make clean` removes host build
-products. To regenerate the diagrams, install the optional Python dependency
-with `python3 -m pip install -r requirements.txt` and run `make figures`.
+products.
 
 ## Board build and limits
 
